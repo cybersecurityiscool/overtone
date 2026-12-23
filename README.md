@@ -1,6 +1,6 @@
 # Overtone source code
 
-Private source for the Overtone app.
+Source code for the Overtone app.
 
 | File in `src` | What it is |
 | --- | --- |
